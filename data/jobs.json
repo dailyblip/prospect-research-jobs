@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T20:54:03.592Z",
-  "count": 14,
+  "generatedAt": "2026-11-29T21:16:12.810Z",
+  "count": 13,
   "rejectedCount": 0,
   "jobs": [
     {
@@ -186,21 +186,6 @@
     },
     {
       "status": "Active",
-      "title": "Associate Director, Prospect Management & Analytics",
-      "employer": "Northwestern University",
-      "location": "Evanston, IL",
-      "workMode": "Unknown",
-      "salaryRange": "Not listed",
-      "postedDate": "2026-10-29",
-      "dateAdded": "2026-10-29T18:56:24.615Z",
-      "source": "Apra Minnesota",
-      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
-      "applyUrl": "https://careers.northwestern.edu/psc/hrnu_er/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=54474&PostingSeq=1",
-      "summary": "",
-      "tags": "Prospect Management, Advancement Analytics, Leadership"
-    },
-    {
-      "status": "Active",
       "title": "Prospect Pipeline Analyst, Prospect Management and Research",
       "employer": "University of Nevada Reno",
       "location": "Reno, NV",
@@ -238,9 +223,8 @@
     },
     {
       "source": "Apra Canada",
-      "ok": false,
-      "found": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "found": 5
     },
     {
       "source": "CARA",
