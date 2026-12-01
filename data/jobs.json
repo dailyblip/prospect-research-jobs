@@ -1,9 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T21:16:12.810Z",
+  "generatedAt": "2026-12-01T03:48:21.567Z",
   "count": 13,
   "rejectedCount": 0,
   "jobs": [
+    {
+      "status": "Active",
+      "title": "Manager, Prospect Research",
+      "employer": "Points of Light",
+      "location": "Remote",
+      "workMode": "Remote",
+      "salaryRange": "Not listed",
+      "postedDate": "2026-11-25",
+      "dateAdded": "2026-12-01T03:48:21.567Z",
+      "source": "Apra Minnesota",
+      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8111a18b-3c54-4bdc-8d99-6bb527a27f0e&ccId=19000101_000001&jobId=956214&source=LR&lang=en_US&source=DLI",
+      "summary": "",
+      "tags": "Prospect Research, Leadership, Remote"
+    },
+    {
+      "status": "Active",
+      "title": "Senior Global Prospect Research Analyst",
+      "employer": "OPERATION SMILE INC",
+      "location": "VIRGINIA BEACH, VA, USA",
+      "workMode": "Hybrid",
+      "salaryRange": "$60,625 - $75,782 year",
+      "postedDate": "2026-11-13",
+      "dateAdded": "2026-12-01T03:48:21.567Z",
+      "source": "Apra Carolinas",
+      "sourceUrl": "https://apracarolinas.wildapricot.org/Jobs?emulatemode=1",
+      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/680547AF6F55DA0A9036DC4054372110/jobs/142457",
+      "summary": "Job Details: Job Location: Operation Smile HQ - VIRGINIA BEACH, VA, Position Type: Full Time, Education Level: 4 Year Degree, Salary Range: $60625.00 - $75782.00Salary/year, Travel Percentage: Up to 25%, Job Shift: Day, Job Category: Fundraising, Role: Senior…",
+      "tags": "Prospect Research, Advancement Analytics, Leadership, Remote"
+    },
     {
       "status": "Active",
       "title": "Associate Director, Prospect Intelligence (Hybrid/Raleigh, NC)",
@@ -92,7 +122,7 @@
       "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
       "applyUrl": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/New-York-NY-HQ-USA/Officer--Prospect-Research---Management_JR00005945?source=LinkedIn",
       "summary": "",
-      "tags": "Prospect Research, Prospect Management, Leadership, Remote"
+      "tags": "Prospect Research, Remote"
     },
     {
       "status": "Active",
@@ -126,21 +156,6 @@
     },
     {
       "status": "Active",
-      "title": "Assistant Director, Prospect Research",
-      "employer": "Stony Brook University",
-      "location": "Stony Brook, NY",
-      "workMode": "Unknown",
-      "salaryRange": "Not listed",
-      "postedDate": "2026-10-31",
-      "dateAdded": "2026-11-04T20:24:36.920Z",
-      "source": "Apra Minnesota",
-      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
-      "applyUrl": "https://stonybrooku.taleo.net/careersection/2/jobdetail.ftl?job=741488",
-      "summary": "",
-      "tags": "Prospect Research, Prospect Management, Leadership"
-    },
-    {
-      "status": "Active",
       "title": "Senior Manager, Prospect Management & Research",
       "employer": "Scripps Research",
       "location": "San Diego, CA",
@@ -171,21 +186,6 @@
     },
     {
       "status": "Active",
-      "title": "Director of Advancement Services & Prospect Development",
-      "employer": "Muskingum University",
-      "location": "New Concord, OH",
-      "workMode": "Unknown",
-      "salaryRange": "Not listed",
-      "postedDate": "2026-10-30",
-      "dateAdded": "2026-11-02T22:17:46.273Z",
-      "source": "Apra Minnesota",
-      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
-      "applyUrl": "https://www.muskingum.edu/human-resources/director-advancement-services-and-prospect-development",
-      "summary": "",
-      "tags": "Prospect Development, Leadership"
-    },
-    {
-      "status": "Active",
       "title": "Prospect Pipeline Analyst, Prospect Management and Research",
       "employer": "University of Nevada Reno",
       "location": "Reno, NV",
@@ -204,7 +204,7 @@
     {
       "source": "Apra Carolinas",
       "ok": true,
-      "found": 9
+      "found": 11
     },
     {
       "source": "Apra Northwest",
