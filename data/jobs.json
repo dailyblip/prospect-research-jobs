@@ -1,9 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T11:46:02.328Z",
+  "generatedAt": "2026-12-03T15:50:08.206Z",
   "count": 12,
   "rejectedCount": 0,
   "jobs": [
+    {
+      "status": "Active",
+      "title": "Mgr Prospect Strategy",
+      "employer": "Children's Minnesota",
+      "location": "MN and WI Remote, Minnesota, United States",
+      "workMode": "Remote",
+      "salaryRange": "Not listed",
+      "postedDate": "2026-12-03",
+      "dateAdded": "2026-12-03T15:50:08.206Z",
+      "source": "Apra Minnesota",
+      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
+      "applyUrl": "https://careers.childrensmn.org/us/en/job/CMOCMCUS260271IREXTERNALENUS/Mgr-Prospect-Strategy?utm_source=linkedin&utm_medium=phenom-feeds",
+      "summary": "About Children’s Minnesota Children’s Minnesota is one of the largest pediatric health systems in the United States and the only health system in Minnesota to provide care exclusively to children, from before birth through young adulthood. An independent and n…",
+      "tags": "Prospect Research, Prospect Development, Prospect Management, Advancement Analytics, Leadership, Remote"
+    },
     {
       "status": "Active",
       "title": "Manager, Prospect Research",
@@ -156,21 +171,6 @@
     },
     {
       "status": "Active",
-      "title": "Senior Director of Prospect Research & Donor Intelligence (Remote)",
-      "employer": "Young Life",
-      "location": "Remote",
-      "workMode": "Remote",
-      "salaryRange": "$98,200.00 - $136,000.00",
-      "postedDate": "2026-11-02",
-      "dateAdded": "2026-11-02T22:17:46.273Z",
-      "source": "Apra Carolinas",
-      "sourceUrl": "https://apracarolinas.wildapricot.org/Jobs?emulatemode=1",
-      "applyUrl": "https://younglife.wd5.myworkdayjobs.com/en-US/YoungLife_Careers/job/Sr-Director-of-Prospect-Research---Donor-Intelligence_JR106363",
-      "summary": "",
-      "tags": "Prospect Research, Leadership, Remote"
-    },
-    {
-      "status": "Active",
       "title": "Prospect Pipeline Analyst, Prospect Management and Research",
       "employer": "University of Nevada Reno",
       "location": "Reno, NV",
@@ -232,12 +232,12 @@
     {
       "source": "HigherEdJobs — Prospect Research",
       "ok": true,
-      "found": 0
+      "found": 1
     },
     {
       "source": "HigherEdJobs — Prospect Development",
       "ok": true,
-      "found": 0
+      "found": 1
     },
     {
       "source": "Philanthropy Jobs — Prospect Research",
