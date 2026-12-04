@@ -1,9 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T15:50:08.206Z",
-  "count": 12,
+  "generatedAt": "2026-12-04T21:28:11.923Z",
+  "count": 14,
   "rejectedCount": 0,
   "jobs": [
+    {
+      "status": "Active",
+      "title": "Analyst, Prospect Development (*Remote)",
+      "employer": "Memorial-Sloan Kettering Cancer Center",
+      "location": "Senior Project Analyst - Philanthropy (*Remote)",
+      "workMode": "Hybrid",
+      "salaryRange": "$83,800.00 - $134,000.00",
+      "postedDate": "2026-12-04",
+      "dateAdded": "2026-12-04T21:28:11.923Z",
+      "source": "Apra Carolinas",
+      "sourceUrl": "https://apracarolinas.wildapricot.org/Jobs?emulatemode=1",
+      "applyUrl": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/633-3rd-Avenue/Analyst--Prospect-Development_103760",
+      "summary": "",
+      "tags": "Prospect Development, Leadership, Remote"
+    },
+    {
+      "status": "Active",
+      "title": "Prospect Research Strategist",
+      "employer": "Seattle Children's Hospital",
+      "location": "Seattle, Washington, United States of America",
+      "workMode": "Hybrid",
+      "salaryRange": "$82 ,736 - $124,104",
+      "postedDate": "2026-12-04",
+      "dateAdded": "2026-12-04T21:28:11.923Z",
+      "source": "Apra Northwest",
+      "sourceUrl": "https://www.apra-nw.org/Jobs?emulatemode=1",
+      "applyUrl": "https://careers.seattlechildrens.org/us/en/job/R265226/Prospect-Research-Strategist",
+      "summary": "Conducts comprehensive prospect research and identification to support major gift initiatives, leadership annual giving, and corporate/foundation funding across the organization. This position facilitates the major donor moves management system and actively pa…",
+      "tags": "Prospect Research"
+    },
     {
       "status": "Active",
       "title": "Mgr Prospect Strategy",
@@ -11,7 +41,7 @@
       "location": "MN and WI Remote, Minnesota, United States",
       "workMode": "Remote",
       "salaryRange": "Not listed",
-      "postedDate": "2026-12-03",
+      "postedDate": "2026-12-04",
       "dateAdded": "2026-12-03T15:50:08.206Z",
       "source": "Apra Minnesota",
       "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
@@ -189,12 +219,12 @@
     {
       "source": "Apra Carolinas",
       "ok": true,
-      "found": 11
+      "found": 10
     },
     {
       "source": "Apra Northwest",
       "ok": true,
-      "found": 2
+      "found": 3
     },
     {
       "source": "Apra Minnesota",
@@ -219,9 +249,8 @@
     },
     {
       "source": "Apra Career Center",
-      "ok": false,
-      "found": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "found": 0
     },
     {
       "source": "CASE Career Central",
@@ -232,18 +261,17 @@
     {
       "source": "HigherEdJobs — Prospect Research",
       "ok": true,
-      "found": 1
+      "found": 0
     },
     {
       "source": "HigherEdJobs — Prospect Development",
       "ok": true,
-      "found": 1
+      "found": 0
     },
     {
       "source": "Philanthropy Jobs — Prospect Research",
-      "ok": false,
-      "found": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "found": 0
     }
   ]
 }
