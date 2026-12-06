@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T21:15:57.202Z",
-  "count": 14,
+  "generatedAt": "2026-12-06T21:15:54.132Z",
+  "count": 12,
   "rejectedCount": 0,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Seattle, Washington, United States of America",
       "workMode": "Hybrid",
       "salaryRange": "$82 ,736 - $124,104",
-      "postedDate": "2026-12-05",
+      "postedDate": "2026-12-06",
       "dateAdded": "2026-12-04T21:28:11.923Z",
       "source": "Apra Northwest",
       "sourceUrl": "https://www.apra-nw.org/Jobs?emulatemode=1",
@@ -41,7 +41,7 @@
       "location": "MN and WI Remote, Minnesota, United States",
       "workMode": "Remote",
       "salaryRange": "Not listed",
-      "postedDate": "2026-12-05",
+      "postedDate": "2026-12-06",
       "dateAdded": "2026-12-03T15:50:08.206Z",
       "source": "Apra Minnesota",
       "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
@@ -168,36 +168,6 @@
       "applyUrl": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/New-York-NY-HQ-USA/Officer--Prospect-Research---Management_JR00005945?source=LinkedIn",
       "summary": "",
       "tags": "Prospect Research, Remote"
-    },
-    {
-      "status": "Active",
-      "title": "Assistant Director, Prospect Research",
-      "employer": "Augusta University",
-      "location": "Augusta, GA",
-      "workMode": "Unknown",
-      "salaryRange": "Not listed",
-      "postedDate": "2026-11-05",
-      "dateAdded": "2026-11-06T19:56:25.766Z",
-      "source": "Apra Minnesota",
-      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
-      "applyUrl": "https://www.higheredjobs.com/admin/details.cfm?JobCode=179608385",
-      "summary": "",
-      "tags": "Prospect Research, Leadership"
-    },
-    {
-      "status": "Active",
-      "title": "AVP Prospect Research and Portfolio Management",
-      "employer": "HonorHealth",
-      "location": "Scottsdale, AZ",
-      "workMode": "Unknown",
-      "salaryRange": "Not listed",
-      "postedDate": "2026-11-05",
-      "dateAdded": "2026-11-06T19:56:25.766Z",
-      "source": "Apra Minnesota",
-      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
-      "applyUrl": "https://honorhealth.wd12.myworkdayjobs.com/HonorHealth_careers/job/HonorHealth---8125-N-Hayden-Rd-Scottsdale-AZ-85258/AVP-Prospect-Research-and-Portfolio-Management_JR0000006442-1?source=LinkedIn",
-      "summary": "",
-      "tags": "Prospect Research, Prospect Management"
     },
     {
       "status": "Active",
