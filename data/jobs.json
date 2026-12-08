@@ -1,9 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T21:15:54.132Z",
-  "count": 12,
+  "generatedAt": "2026-12-08T02:57:16.028Z",
+  "count": 13,
   "rejectedCount": 0,
   "jobs": [
+    {
+      "status": "Active",
+      "title": "Manager, Prospect Development (Remote)",
+      "employer": "American Cancer Society",
+      "location": "Remote",
+      "workMode": "Remote",
+      "salaryRange": "$67,000 to $70,000",
+      "postedDate": "2026-12-07",
+      "dateAdded": "2026-12-08T02:57:16.028Z",
+      "source": "Apra Carolinas",
+      "sourceUrl": "https://apracarolinas.wildapricot.org/Jobs?emulatemode=1",
+      "applyUrl": "https://acs.wd5.myworkdayjobs.com/en-US/ACSCareers/job/Manager--Prospect-Development_JR3840",
+      "summary": "",
+      "tags": "Prospect Development, Leadership, Remote"
+    },
     {
       "status": "Active",
       "title": "Prospect Research Strategist",
@@ -11,7 +26,7 @@
       "location": "Seattle, Washington, United States of America",
       "workMode": "Hybrid",
       "salaryRange": "$82 ,736 - $124,104",
-      "postedDate": "2026-12-06",
+      "postedDate": "2026-12-08",
       "dateAdded": "2026-12-04T21:28:11.923Z",
       "source": "Apra Northwest",
       "sourceUrl": "https://www.apra-nw.org/Jobs?emulatemode=1",
@@ -41,7 +56,7 @@
       "location": "MN and WI Remote, Minnesota, United States",
       "workMode": "Remote",
       "salaryRange": "Not listed",
-      "postedDate": "2026-12-06",
+      "postedDate": "2026-12-08",
       "dateAdded": "2026-12-03T15:50:08.206Z",
       "source": "Apra Minnesota",
       "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
@@ -189,7 +204,7 @@
     {
       "source": "Apra Carolinas",
       "ok": true,
-      "found": 10
+      "found": 11
     },
     {
       "source": "Apra Northwest",
@@ -232,7 +247,7 @@
     {
       "source": "HigherEdJobs — Prospect Research",
       "ok": true,
-      "found": 1
+      "found": 0
     },
     {
       "source": "HigherEdJobs — Prospect Development",
