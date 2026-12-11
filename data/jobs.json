@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T04:06:23.265Z",
-  "count": 13,
+  "generatedAt": "2026-12-11T06:33:44.988Z",
+  "count": 12,
   "rejectedCount": 0,
   "jobs": [
     {
@@ -26,7 +26,7 @@
       "location": "Seattle, Washington, United States of America",
       "workMode": "Hybrid",
       "salaryRange": "$82 ,736 - $124,104",
-      "postedDate": "2026-12-09",
+      "postedDate": "2026-12-10",
       "dateAdded": "2026-12-04T21:28:11.923Z",
       "source": "Apra Northwest",
       "sourceUrl": "https://www.apra-nw.org/Jobs?emulatemode=1",
@@ -56,7 +56,7 @@
       "location": "MN and WI Remote, Minnesota, United States",
       "workMode": "Remote",
       "salaryRange": "Not listed",
-      "postedDate": "2026-12-10",
+      "postedDate": "2026-12-11",
       "dateAdded": "2026-12-03T15:50:08.206Z",
       "source": "Apra Minnesota",
       "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
@@ -171,21 +171,6 @@
     },
     {
       "status": "Active",
-      "title": "Officer, Prospect Research & Management",
-      "employer": "The International Rescue Committee",
-      "location": "Remote",
-      "workMode": "Remote",
-      "salaryRange": "Not listed",
-      "postedDate": "2026-11-10",
-      "dateAdded": "2026-11-11T20:10:29.046Z",
-      "source": "Apra Minnesota",
-      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
-      "applyUrl": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/New-York-NY-HQ-USA/Officer--Prospect-Research---Management_JR00005945?source=LinkedIn",
-      "summary": "",
-      "tags": "Prospect Research, Remote"
-    },
-    {
-      "status": "Active",
       "title": "Prospect Management Analyst",
       "employer": "University of Wisconsin - Milwaukee",
       "location": "Milwaukee, WI $68,000 - $75,000 per year",
@@ -223,9 +208,8 @@
     },
     {
       "source": "Apra Canada",
-      "ok": false,
-      "found": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "found": 5
     },
     {
       "source": "CARA",
