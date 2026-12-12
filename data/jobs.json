@@ -1,9 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T06:33:44.988Z",
-  "count": 12,
+  "generatedAt": "2026-12-12T06:30:48.510Z",
+  "count": 13,
   "rejectedCount": 0,
   "jobs": [
+    {
+      "status": "Active",
+      "title": "Prospect Development Associate",
+      "employer": "University of St Thomas",
+      "location": "Minneapolis, MN, US",
+      "workMode": "Remote",
+      "salaryRange": "Not listed",
+      "postedDate": "2026-12-10",
+      "dateAdded": "2026-12-12T06:30:48.510Z",
+      "source": "Apra Minnesota",
+      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
+      "applyUrl": "https://staffemployment-stthomas.icims.com/jobs/10926/prospect-development-associate/job?mobile=true&needsRedirect=false",
+      "summary": "OVERVIEW The University of St. Thomas invites qualified candidates to apply for a Prospect Development Associate position within the department for University Advancement. This position will work on the Minneapolis campus four days per week, with one remote el…",
+      "tags": "Prospect Research, Prospect Development, Prospect Management, Advancement Analytics, Leadership, Remote"
+    },
     {
       "status": "Active",
       "title": "Manager, Prospect Development (Remote)",
@@ -26,7 +41,7 @@
       "location": "Seattle, Washington, United States of America",
       "workMode": "Hybrid",
       "salaryRange": "$82 ,736 - $124,104",
-      "postedDate": "2026-12-10",
+      "postedDate": "2026-12-12",
       "dateAdded": "2026-12-04T21:28:11.923Z",
       "source": "Apra Northwest",
       "sourceUrl": "https://www.apra-nw.org/Jobs?emulatemode=1",
@@ -146,7 +161,7 @@
       "location": "Washington, DC, US",
       "workMode": "Hybrid",
       "salaryRange": "Not listed",
-      "postedDate": "2026-11-14",
+      "postedDate": "2026-12-12",
       "dateAdded": "2026-11-15T19:21:12.013Z",
       "source": "Apra Minnesota",
       "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
@@ -199,7 +214,7 @@
     {
       "source": "Apra Minnesota",
       "ok": true,
-      "found": 11
+      "found": 12
     },
     {
       "source": "Apra Georgia",
