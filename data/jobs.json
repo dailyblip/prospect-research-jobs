@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T05:11:56.954Z",
-  "count": 13,
+  "generatedAt": "2026-12-14T04:22:05.861Z",
+  "count": 11,
   "rejectedCount": 0,
   "jobs": [
     {
@@ -71,7 +71,7 @@
       "location": "MN and WI Remote, Minnesota, United States",
       "workMode": "Remote",
       "salaryRange": "Not listed",
-      "postedDate": "2026-12-11",
+      "postedDate": "2026-12-14",
       "dateAdded": "2026-12-03T15:50:08.206Z",
       "source": "Apra Minnesota",
       "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
@@ -93,21 +93,6 @@
       "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8111a18b-3c54-4bdc-8d99-6bb527a27f0e&ccId=19000101_000001&jobId=956214&source=LR&lang=en_US&source=DLI",
       "summary": "",
       "tags": "Prospect Research, Leadership, Remote"
-    },
-    {
-      "status": "Active",
-      "title": "Senior Global Prospect Research Analyst",
-      "employer": "OPERATION SMILE INC",
-      "location": "VIRGINIA BEACH, VA, USA",
-      "workMode": "Hybrid",
-      "salaryRange": "$60,625 - $75,782 year",
-      "postedDate": "2026-11-13",
-      "dateAdded": "2026-12-01T03:48:21.567Z",
-      "source": "Apra Carolinas",
-      "sourceUrl": "https://apracarolinas.wildapricot.org/Jobs?emulatemode=1",
-      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/680547AF6F55DA0A9036DC4054372110/jobs/142457",
-      "summary": "Job Details: Job Location: Operation Smile HQ - VIRGINIA BEACH, VA, Position Type: Full Time, Education Level: 4 Year Degree, Salary Range: $60625.00 - $75782.00Salary/year, Travel Percentage: Up to 25%, Job Shift: Day, Job Category: Fundraising, Role: Senior…",
-      "tags": "Prospect Research, Advancement Analytics, Leadership, Remote"
     },
     {
       "status": "Active",
@@ -168,21 +153,6 @@
       "applyUrl": "https://recruiting.paylocity.com/recruiting/jobs/Details/4577253/Washington-National-Cathedral/Associate-Director-of-Prospect-Development",
       "summary": "Description The Associate Director of Prospect Development reports to the Senior Director of Development Operations and provides strategic leadership for prospect management at Washington National Cathedral (WNC). The position oversees prospect research, portf…",
       "tags": "Prospect Research, Prospect Development, Prospect Management, Advancement Analytics, Leadership"
-    },
-    {
-      "status": "Active",
-      "title": "Prospect Research Specialist (Remote)",
-      "employer": "Gary Sinise Foundation",
-      "location": "Remote",
-      "workMode": "Remote",
-      "salaryRange": "$74,000 - $79,000",
-      "postedDate": "2026-11-13",
-      "dateAdded": "2026-11-13T20:28:15.752Z",
-      "source": "Apra Carolinas",
-      "sourceUrl": "https://apracarolinas.wildapricot.org/Jobs?emulatemode=1",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489590350/",
-      "summary": "",
-      "tags": "Prospect Research, Remote"
     },
     {
       "status": "Active",
@@ -252,7 +222,7 @@
     {
       "source": "HigherEdJobs — Prospect Development",
       "ok": true,
-      "found": 1
+      "found": 0
     },
     {
       "source": "Philanthropy Jobs — Prospect Research",
