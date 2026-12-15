@@ -1,9 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T04:22:05.861Z",
+  "generatedAt": "2026-12-15T10:46:46.187Z",
   "count": 11,
   "rejectedCount": 0,
   "jobs": [
+    {
+      "status": "Active",
+      "title": "Development Manager, Prospect Research & Intelligence (Remote)",
+      "employer": "Merit America",
+      "location": "Remote",
+      "workMode": "Hybrid",
+      "salaryRange": "$103,000",
+      "postedDate": "2026-12-14",
+      "dateAdded": "2026-12-15T10:46:46.187Z",
+      "source": "Apra Carolinas",
+      "sourceUrl": "https://apracarolinas.wildapricot.org/Jobs?emulatemode=1",
+      "applyUrl": "https://meritamerica.org/join-our-team/open-roles/?gh_jid=6270028004",
+      "summary": "",
+      "tags": "Prospect Research, Leadership, Remote"
+    },
     {
       "status": "Active",
       "title": "Prospect Development Associate",
@@ -41,7 +56,7 @@
       "location": "Seattle, Washington, United States of America",
       "workMode": "Hybrid",
       "salaryRange": "$82 ,736 - $124,104",
-      "postedDate": "2026-12-13",
+      "postedDate": "2026-12-15",
       "dateAdded": "2026-12-04T21:28:11.923Z",
       "source": "Apra Northwest",
       "sourceUrl": "https://www.apra-nw.org/Jobs?emulatemode=1",
@@ -63,21 +78,6 @@
       "applyUrl": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/633-3rd-Avenue/Analyst--Prospect-Development_103760",
       "summary": "",
       "tags": "Prospect Development, Leadership, Remote"
-    },
-    {
-      "status": "Active",
-      "title": "Mgr Prospect Strategy",
-      "employer": "Children's Minnesota",
-      "location": "MN and WI Remote, Minnesota, United States",
-      "workMode": "Remote",
-      "salaryRange": "Not listed",
-      "postedDate": "2026-12-14",
-      "dateAdded": "2026-12-03T15:50:08.206Z",
-      "source": "Apra Minnesota",
-      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
-      "applyUrl": "https://careers.childrensmn.org/us/en/job/CMOCMCUS260271IREXTERNALENUS/Mgr-Prospect-Strategy?utm_source=linkedin&utm_medium=phenom-feeds",
-      "summary": "About Children’s Minnesota Children’s Minnesota is one of the largest pediatric health systems in the United States and the only health system in Minnesota to provide care exclusively to children, from before birth through young adulthood. An independent and n…",
-      "tags": "Prospect Research, Prospect Development, Prospect Management, Advancement Analytics, Leadership, Remote"
     },
     {
       "status": "Active",
@@ -174,7 +174,7 @@
     {
       "source": "Apra Carolinas",
       "ok": true,
-      "found": 11
+      "found": 10
     },
     {
       "source": "Apra Northwest",
@@ -217,7 +217,7 @@
     {
       "source": "HigherEdJobs — Prospect Research",
       "ok": true,
-      "found": 1
+      "found": 0
     },
     {
       "source": "HigherEdJobs — Prospect Development",
