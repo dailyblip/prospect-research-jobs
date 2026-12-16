@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T06:31:40.284Z",
+  "generatedAt": "2026-12-16T21:41:49.605Z",
   "count": 10,
   "rejectedCount": 0,
   "jobs": [
@@ -9,7 +9,7 @@
       "title": "Development Manager, Prospect Research & Intelligence (Remote)",
       "employer": "Merit America",
       "location": "Remote",
-      "workMode": "Hybrid",
+      "workMode": "Remote",
       "salaryRange": "$103,000",
       "postedDate": "2026-12-14",
       "dateAdded": "2026-12-15T10:46:46.187Z",
@@ -159,7 +159,7 @@
     {
       "source": "Apra Carolinas",
       "ok": true,
-      "found": 10
+      "found": 9
     },
     {
       "source": "Apra Northwest",
