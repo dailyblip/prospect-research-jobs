@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T10:46:46.187Z",
-  "count": 11,
+  "generatedAt": "2026-12-16T06:31:40.284Z",
+  "count": 10,
   "rejectedCount": 0,
   "jobs": [
     {
@@ -48,21 +48,6 @@
       "applyUrl": "https://acs.wd5.myworkdayjobs.com/en-US/ACSCareers/job/Manager--Prospect-Development_JR3840",
       "summary": "",
       "tags": "Prospect Development, Leadership, Remote"
-    },
-    {
-      "status": "Active",
-      "title": "Prospect Research Strategist",
-      "employer": "Seattle Children's Hospital",
-      "location": "Seattle, Washington, United States of America",
-      "workMode": "Hybrid",
-      "salaryRange": "$82 ,736 - $124,104",
-      "postedDate": "2026-12-15",
-      "dateAdded": "2026-12-04T21:28:11.923Z",
-      "source": "Apra Northwest",
-      "sourceUrl": "https://www.apra-nw.org/Jobs?emulatemode=1",
-      "applyUrl": "https://careers.seattlechildrens.org/us/en/job/R265226/Prospect-Research-Strategist",
-      "summary": "Conducts comprehensive prospect research and identification to support major gift initiatives, leadership annual giving, and corporate/foundation funding across the organization. This position facilitates the major donor moves management system and actively pa…",
-      "tags": "Prospect Research"
     },
     {
       "status": "Active",
