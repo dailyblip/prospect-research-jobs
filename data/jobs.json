@@ -1,9 +1,129 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T18:24:04.013Z",
-  "count": 10,
+  "generatedAt": "2026-12-18T18:05:14.793Z",
+  "count": 17,
   "rejectedCount": 0,
   "jobs": [
+    {
+      "status": "Active",
+      "title": "Senior Prospect Research Analyst",
+      "employer": "Dana-Farber Cancer Institute",
+      "location": "BROOKLINE, MA, US",
+      "workMode": "Remote",
+      "salaryRange": "$78,800 - $86,700 year",
+      "postedDate": "2026-12-18",
+      "dateAdded": "2026-12-18T18:05:14.793Z",
+      "source": "Apra Minnesota",
+      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
+      "applyUrl": "https://careers.dana-farber.org/job/2813/senior-prospect-research-analyst-development-fundraising-us-ma-brookline-10-brookline-place/",
+      "summary": "The Senior Analyst, Prospect Research, advances Dana-Farber Cancer Institute's mission by providing strategic research to the Division of Philanthropy, a fundraising office that raises more than $400M annually in support of cancer research and patient care. Pa…",
+      "tags": "Prospect Research, Prospect Management, Advancement Analytics, Leadership, Remote"
+    },
+    {
+      "status": "Active",
+      "title": "Director, Prospect Management",
+      "employer": "Vanderbilt University",
+      "location": "Nashville, TN (hybrid)",
+      "workMode": "Hybrid",
+      "salaryRange": "Not listed",
+      "postedDate": "2026-12-17",
+      "dateAdded": "2026-12-18T18:05:14.793Z",
+      "source": "Apra Minnesota",
+      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
+      "applyUrl": "https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009187?utm_source=linkedin&utm_medium=jobboard",
+      "summary": "",
+      "tags": "Prospect Management, Leadership"
+    },
+    {
+      "status": "Active",
+      "title": "Prospect Development Manager",
+      "employer": "GREATER CHICAGO FOOD DEPOSITORY",
+      "location": "Chicago, IL, USA",
+      "workMode": "Onsite",
+      "salaryRange": "$75,000 - $82,500 year",
+      "postedDate": "2026-12-15",
+      "dateAdded": "2026-12-18T18:05:14.793Z",
+      "source": "Apra Minnesota",
+      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
+      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/963CA0E804EE73647DBA500D16B2E593/jobs/197476",
+      "summary": "Job Details: Job Location: Greater Chicago Food Depository - Chicago, IL, Education Level: None, Salary Range: $75000.00 - $82500.00Salary, Job Shift: Day, General Description The Prospect Development Manager is responsible for conducting proactive and reactiv…",
+      "tags": "Prospect Research, Prospect Development, Prospect Management, Advancement Analytics, Leadership"
+    },
+    {
+      "status": "Active",
+      "title": "Director, Prospect Development",
+      "employer": "UT Health San Antonio",
+      "location": "San Antonio, TX",
+      "workMode": "Unknown",
+      "salaryRange": "Not listed",
+      "postedDate": "2026-12-15",
+      "dateAdded": "2026-12-18T18:05:14.793Z",
+      "source": "Apra Minnesota",
+      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
+      "applyUrl": "https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8717?utm_medium=jobboard&utm_source=linkedin",
+      "summary": "",
+      "tags": "Prospect Development, Leadership"
+    },
+    {
+      "status": "Active",
+      "title": "Sr. Advisor, Prospect Development",
+      "employer": "ALSAC (American Lebanese Syrian Associated Charities)",
+      "location": "Memphis, TN (hybrid)",
+      "workMode": "Hybrid",
+      "salaryRange": "Not listed",
+      "postedDate": "2026-12-10",
+      "dateAdded": "2026-12-18T18:05:14.793Z",
+      "source": "Apra Minnesota",
+      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
+      "applyUrl": "https://alsacstjude.wd1.myworkdayjobs.com/en-US/careersalsacstjude/job/Memphis-TN/Sr-Advisor--Prospect-Development--Memphis--TN-_R0011390?source=LinkedIn",
+      "summary": "",
+      "tags": "Prospect Development"
+    },
+    {
+      "status": "Active",
+      "title": "Prospect Research and Management Specialist",
+      "employer": "Shirley Ryan AbilityLab",
+      "location": "Chicago, IL (hybrid)",
+      "workMode": "Hybrid",
+      "salaryRange": "Not listed",
+      "postedDate": "2026-12-08",
+      "dateAdded": "2026-12-18T18:05:14.793Z",
+      "source": "Apra Minnesota",
+      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
+      "applyUrl": "https://sralab.wd1.myworkdayjobs.com/en-US/SRAlabCareers/details/Prospect-Research-and-Management-Specialist_JR-1065767-1?q=prospect%20research&_gl=1*17tdfv4*_gcl_aw*R0NMLjE3NDU4NTQ1MzguQ2owS0NRand6cnpBQmhEOEFSSXNBTmxTV05ONVJEdVF5WHI1Y3BmZ1pwSUlUY2JTY0M0OFpvanhYUTR4ZmNmWnNXaGpJVUNkdl9JaTJMb2FBb2E5RUFMd193Y0I.*_gcl_au*MTg2NjMyNjIzMi4xNzQwNDM2OTMy*_ga*NjY5OTMwOTUzLjE3MTcxMDQyOTg.*_ga_5723NF1DD5*MTc0NjAyMjYxOC4yMjEuMS4xNzQ2MDMxNjc5LjU5LjAuMA..",
+      "summary": "",
+      "tags": "Prospect Research"
+    },
+    {
+      "status": "Active",
+      "title": "Database and Prospect Management Specialist",
+      "employer": "Mitchell Hamline School of Law",
+      "location": "SAINT PAUL, MN, USA",
+      "workMode": "Unknown",
+      "salaryRange": "$24 - $30 hour",
+      "postedDate": "2026-12-03",
+      "dateAdded": "2026-12-18T18:05:14.793Z",
+      "source": "Apra Minnesota",
+      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
+      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/43A4B4902ABC5C5082B9B69631275CA0/jobs/261783?source=LinkedIn&src=LinkedIn",
+      "summary": "Job Details: Job Location: Mitchell Hamline School of Law - SAINT PAUL, MN, Position Type: Staff, Education Level: Bachelor Degree, Salary Range: $24.00 - $30.00Hourly, Travel Percentage: None, The Data and Prospect Management Specialist supports fundraising a…",
+      "tags": "Prospect Research, Prospect Management, Advancement Analytics, Leadership"
+    },
+    {
+      "status": "Active",
+      "title": "Assistant Director, Prospect Research",
+      "employer": "Harvard University",
+      "location": "Cambridge, MA, United States",
+      "workMode": "Hybrid",
+      "salaryRange": "Not listed",
+      "postedDate": "2026-11-19",
+      "dateAdded": "2026-12-18T18:05:14.793Z",
+      "source": "Apra Minnesota",
+      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
+      "applyUrl": "https://careers.harvard.edu/job/assistant-director-prospect-research-in-cambridge-ma-united-states-jid-2566?_atxsrc=linkedin&utm_source=linkedin",
+      "summary": "Company Description By working at Harvard University, you join a vibrant community that advances Harvard's world-changing mission in meaningful ways, inspires innovation and collaboration, and builds skills and expertise. We are dedicated to creating a diverse…",
+      "tags": "Prospect Research, Prospect Development, Prospect Management, Advancement Analytics, Leadership"
+    },
     {
       "status": "Active",
       "title": "Development Manager, Prospect Research & Intelligence (Remote)",
@@ -111,21 +231,6 @@
     },
     {
       "status": "Active",
-      "title": "Director of Prospect Research and Analytics (Chapel Hill, NC)",
-      "employer": "UNC at Chapel Hill",
-      "location": "Chapel Hill, NC",
-      "workMode": "Unknown",
-      "salaryRange": "Not listed",
-      "postedDate": "2026-11-17",
-      "dateAdded": "2026-11-17T21:44:44.557Z",
-      "source": "Apra Carolinas",
-      "sourceUrl": "https://apracarolinas.wildapricot.org/Jobs?emulatemode=1",
-      "applyUrl": "https://unc.peopleadmin.com/postings/328033",
-      "summary": "",
-      "tags": "Prospect Research, Advancement Analytics, Leadership"
-    },
-    {
-      "status": "Active",
       "title": "Associate Director of Prospect Development",
       "employer": "Washington National Cathedral",
       "location": "Washington, DC, US",
@@ -159,17 +264,17 @@
     {
       "source": "Apra Carolinas",
       "ok": true,
-      "found": 9
+      "found": 10
     },
     {
       "source": "Apra Northwest",
       "ok": true,
-      "found": 3
+      "found": 2
     },
     {
       "source": "Apra Minnesota",
       "ok": true,
-      "found": 12
+      "found": 20
     },
     {
       "source": "Apra Georgia",
@@ -202,12 +307,12 @@
     {
       "source": "HigherEdJobs — Prospect Research",
       "ok": true,
-      "found": 0
+      "found": 1
     },
     {
       "source": "HigherEdJobs — Prospect Development",
       "ok": true,
-      "found": 0
+      "found": 1
     },
     {
       "source": "Philanthropy Jobs — Prospect Research",
