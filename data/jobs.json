@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T18:05:14.793Z",
-  "count": 17,
+  "generatedAt": "2026-12-19T17:36:08.984Z",
+  "count": 16,
   "rejectedCount": 0,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "BROOKLINE, MA, US",
       "workMode": "Remote",
       "salaryRange": "$78,800 - $86,700 year",
-      "postedDate": "2026-12-18",
+      "postedDate": "2026-12-19",
       "dateAdded": "2026-12-18T18:05:14.793Z",
       "source": "Apra Minnesota",
       "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
@@ -216,21 +216,6 @@
     },
     {
       "status": "Active",
-      "title": "Director of Prospect Development (Wilmington, NC)",
-      "employer": "University of North Carolina Wilmington",
-      "location": "Wilmington, NC",
-      "workMode": "Remote",
-      "salaryRange": "$74,000 to $92,000",
-      "postedDate": "2026-11-18",
-      "dateAdded": "2026-11-19T21:28:28.094Z",
-      "source": "Apra Carolinas",
-      "sourceUrl": "https://apracarolinas.wildapricot.org/Jobs?emulatemode=1",
-      "applyUrl": "https://jobs.uncw.edu/postings/41596",
-      "summary": "",
-      "tags": "Prospect Development, Leadership, Remote"
-    },
-    {
-      "status": "Active",
       "title": "Associate Director of Prospect Development",
       "employer": "Washington National Cathedral",
       "location": "Washington, DC, US",
@@ -312,7 +297,7 @@
     {
       "source": "HigherEdJobs — Prospect Development",
       "ok": true,
-      "found": 1
+      "found": 0
     },
     {
       "source": "Philanthropy Jobs — Prospect Research",
