@@ -1,9 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T19:54:05.034Z",
-  "count": 15,
+  "generatedAt": "2026-12-23T19:34:20.459Z",
+  "count": 17,
   "rejectedCount": 0,
   "jobs": [
+    {
+      "status": "Active",
+      "title": "Associate Director, Research & Prospect Development (Remote)",
+      "employer": "Reproductive Freedom for All",
+      "location": "Remote",
+      "workMode": "Remote",
+      "salaryRange": "$90,000 - $130,000",
+      "postedDate": "2026-12-23",
+      "dateAdded": "2026-12-23T19:34:20.459Z",
+      "source": "Apra Carolinas",
+      "sourceUrl": "https://apracarolinas.wildapricot.org/Jobs?emulatemode=1",
+      "applyUrl": "https://job-boards.greenhouse.io/reproductivefreedomforall/jobs/5330117007",
+      "summary": "",
+      "tags": "Prospect Development, Leadership, Remote"
+    },
+    {
+      "status": "Active",
+      "title": "Director of Prospect Development (Remote)",
+      "employer": "Hebrew Union College",
+      "location": "Remote",
+      "workMode": "Remote",
+      "salaryRange": "$100,000 - $150,000",
+      "postedDate": "2026-12-23",
+      "dateAdded": "2026-12-23T19:34:20.459Z",
+      "source": "Apra Carolinas",
+      "sourceUrl": "https://apracarolinas.wildapricot.org/Jobs?emulatemode=1",
+      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705179",
+      "summary": "",
+      "tags": "Prospect Development, Leadership, Remote"
+    },
     {
       "status": "Active",
       "title": "Senior Prospect Research Analyst",
@@ -11,7 +41,7 @@
       "location": "BROOKLINE, MA, US",
       "workMode": "Remote",
       "salaryRange": "$78,800 - $86,700 year",
-      "postedDate": "2026-12-22",
+      "postedDate": "2026-12-23",
       "dateAdded": "2026-12-18T18:05:14.793Z",
       "source": "Apra Minnesota",
       "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
@@ -234,7 +264,7 @@
     {
       "source": "Apra Carolinas",
       "ok": true,
-      "found": 10
+      "found": 12
     },
     {
       "source": "Apra Northwest",
