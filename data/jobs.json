@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T19:17:41.319Z",
-  "count": 17,
+  "generatedAt": "2026-12-26T18:02:47.726Z",
+  "count": 15,
   "rejectedCount": 0,
   "jobs": [
     {
@@ -41,7 +41,7 @@
       "location": "BROOKLINE, MA, US",
       "workMode": "Remote",
       "salaryRange": "$78,800 - $86,700 year",
-      "postedDate": "2026-12-25",
+      "postedDate": "2026-12-26",
       "dateAdded": "2026-12-18T18:05:14.793Z",
       "source": "Apra Minnesota",
       "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
@@ -198,36 +198,6 @@
       "applyUrl": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/633-3rd-Avenue/Analyst--Prospect-Development_103760",
       "summary": "",
       "tags": "Prospect Development, Leadership, Remote"
-    },
-    {
-      "status": "Active",
-      "title": "Manager, Prospect Research",
-      "employer": "Points of Light",
-      "location": "Remote",
-      "workMode": "Remote",
-      "salaryRange": "Not listed",
-      "postedDate": "2026-11-25",
-      "dateAdded": "2026-12-01T03:48:21.567Z",
-      "source": "Apra Minnesota",
-      "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8111a18b-3c54-4bdc-8d99-6bb527a27f0e&ccId=19000101_000001&jobId=956214&source=LR&lang=en_US&source=DLI",
-      "summary": "",
-      "tags": "Prospect Research, Leadership, Remote"
-    },
-    {
-      "status": "Active",
-      "title": "Associate Director, Prospect Intelligence (Hybrid/Raleigh, NC)",
-      "employer": "NC State University",
-      "location": "Hybrid/Raleigh, NC",
-      "workMode": "Hybrid",
-      "salaryRange": "Not listed",
-      "postedDate": "2026-11-25",
-      "dateAdded": "2026-11-25T22:28:33.210Z",
-      "source": "Apra Carolinas",
-      "sourceUrl": "https://apracarolinas.wildapricot.org/Jobs?emulatemode=1",
-      "applyUrl": "https://jobs.ncsu.edu/postings/237713",
-      "summary": "",
-      "tags": "Leadership"
     },
     {
       "status": "Active",
