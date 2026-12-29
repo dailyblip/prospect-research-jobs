@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T23:19:55.476Z",
+  "generatedAt": "2026-12-29T20:45:48.998Z",
   "count": 15,
   "rejectedCount": 0,
   "jobs": [
@@ -41,7 +41,7 @@
       "location": "BROOKLINE, MA, US",
       "workMode": "Remote",
       "salaryRange": "$78,800 - $86,700 year",
-      "postedDate": "2026-12-28",
+      "postedDate": "2026-12-29",
       "dateAdded": "2026-12-18T18:05:14.793Z",
       "source": "Apra Minnesota",
       "sourceUrl": "https://apra-mn.org/jobs?emulatemode=1",
@@ -253,8 +253,9 @@
     },
     {
       "source": "Apra Canada",
-      "ok": true,
-      "found": 5
+      "ok": false,
+      "found": 0,
+      "error": "HTTP 403"
     },
     {
       "source": "CARA",
@@ -264,9 +265,8 @@
     },
     {
       "source": "Apra Career Center",
-      "ok": false,
-      "found": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "found": 0
     },
     {
       "source": "CASE Career Central",
@@ -286,9 +286,8 @@
     },
     {
       "source": "Philanthropy Jobs — Prospect Research",
-      "ok": false,
-      "found": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "found": 0
     }
   ]
 }
